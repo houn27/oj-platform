@@ -1,0 +1,24 @@
+.DS_Store
+
+# Build
+bin/
+app
+server
+
+# Go
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+coverage.out
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Env
+.env
